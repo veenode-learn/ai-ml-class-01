@@ -1,0 +1,13 @@
+order_id,city,product_id,quantity
+O101, Lagos ,P01,2
+O102,Accra,P02,1
+O103,lagos,P03,3
+O104,Lagos,P01,
+O105,Abuja,P03,3
+O106,Accra,P01,-1
+O107,,P04,1
+O108,Abuja,P99,2
+O109,Lagos,P03,6
+O110,Abuja,P02,1
+O111,Accra,P04,1
+O101, Lagos ,P01,2
